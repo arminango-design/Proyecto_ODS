@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SobraCero | ODS 12 Producción y consumo responsables</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#inicio">SobraCero</a>
+  <nav>
+    <a href="#problema">Problema</a>
+    <a href="#solucion">Solución</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#tecnologias">Tecnología</a>
+    <a class="btn btn-small" href="#contacto">Únete</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+      <p class="tag">ODS 12 · Producción y consumo responsables</p>
+      <h1>La comida que sobra hoy es la cena de alguien.</h1>
+      <p class="lead">SobraCero conecta panaderías, restaurantes y tiendas con vecinos que pueden rescatar su comida sobrante a mitad de precio.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#contacto">Quiero rescatar comida</a>
+        <a class="btn btn-ghost" href="#solucion">Cómo funciona</a>
+      </div>
+    </div>
+
+    <div class="bag-scene" aria-hidden="true">
+      <span class="food f1">🥖</span>
+      <span class="food f2">🍎</span>
+      <span class="food f3">🥕</span>
+      <span class="food f4">🍕</span>
+      <div class="bag">
+        <span>Bolsa sorpresa</span>
+        <strong>$3</strong>
+        <small>valor real $8</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="problema">
+    <div class="wrap two-col">
+      <div>
+        <h2>Se tira comida buena mientras hay familias que la necesitan.</h2>
+        <p>Cada día, panaderías, restaurantes y supermercados cierran con productos que siguen en buen estado pero ya no se pueden vender al precio normal. Terminan en la basura.</p>
+        <p>Al mismo tiempo, muchas personas buscan opciones más baratas para comer bien. Falta algo que las conecte.</p>
+      </div>
+      <ul class="problems">
+        <li><strong>Para los negocios:</strong> pierden dinero cada vez que botan producto.</li>
+        <li><strong>Para las familias:</strong> la comida cada vez cuesta más.</li>
+        <li><strong>Para el planeta:</strong> la comida desperdiciada genera gases de efecto invernadero.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" id="solucion">
+    <div class="wrap">
+      <h2>Una app, tres pasos.</h2>
+      <ol class="steps" id="steps">
+        <li class="step"><span class="dot">1</span><h3>El negocio publica</h3><p>Antes de cerrar, sube su bolsa sorpresa con precio rebajado y hora de retiro.</p></li>
+        <li class="step"><span class="dot">2</span><h3>El vecino reserva</h3><p>Ve en un mapa las bolsas cercanas, reserva y paga desde el celular.</p></li>
+        <li class="step"><span class="dot">3</span><h3>Todos ganan</h3><p>Retira su bolsa con un código. El negocio vende y la comida no se pierde.</p></li>
+      </ol>
+      <p class="beneficiarios"><strong>¿A quién beneficia?</strong> A estudiantes, familias y adultos mayores que ahorran en su comida, y a negocios locales que reducen pérdidas.</p>
+    </div>
+  </section>
+
+  <section class="section" id="beneficios">
+    <div class="wrap">
+      <h2>Calcula tu impacto.</h2>
+      <div class="calc">
+        <label for="slider">Bolsas que rescatas por semana: <strong id="bolsas">3</strong></label>
+        <input type="range" id="slider" min="1" max="14" value="3">
+        <div class="results">
+          <div><strong id="kg">0</strong><span>kg de comida salvados al año</span></div>
+          <div><strong id="co2">0</strong><span>kg de CO₂ evitados al año</span></div>
+          <div><strong id="dinero">0</strong><span>dólares ahorrados al año</span></div>
+        </div>
+        <p class="note">Estimación: 1 bolsa ≈ 1,5 kg de comida, ≈ 2,5 kg de CO₂ por kg de comida y $5 de ahorro por bolsa.</p>
+      </div>
+      <div class="benefits">
+        <article><h3>Menos desperdicio</h3><p>La comida llega a un plato, no a la basura.</p></article>
+        <article><h3>Ahorro real</h3><p>Comida de calidad a mitad de precio.</p></article>
+        <article><h3>Negocios más fuertes</h3><p>Convierten pérdidas en ventas.</p></article>
+        <article><h3>Planeta más sano</h3><p>Menos emisiones por residuos orgánicos.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="tecnologias">
+    <div class="wrap">
+      <h2>Tecnologías que usamos.</h2>
+      <div class="chips">
+        <span>App móvil</span><span>Mapa y geolocalización</span><span>Notificaciones push</span>
+        <span>Base de datos en la nube</span><span>Pagos digitales</span><span>Códigos QR</span>
+        <span>HTML, CSS y JavaScript</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta" id="contacto">
+    <div class="wrap narrow">
+      <h2>Sé de los primeros en rescatar comida.</h2>
+      <p>Déjanos tu correo y te avisamos cuando SobraCero llegue a tu ciudad.</p>
+      <form id="form" novalidate>
+        <input type="text" id="nombre" placeholder="Tu nombre" aria-label="Tu nombre">
+        <input type="email" id="correo" placeholder="Tu correo" aria-label="Tu correo">
+        <button class="btn" type="submit">Quiero participar</button>
+      </form>
+      <p class="msg" id="msg" role="status"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>SobraCero · Proyecto estudiantil alineado al ODS 12: garantizar modalidades de consumo y producción sostenibles.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
